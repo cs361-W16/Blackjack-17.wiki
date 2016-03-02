@@ -2,12 +2,12 @@
 
 
 
-<u>Paper Prototypes</u>
-Regular:
+<u>Paper Prototypes</u><br><br>
+Regular:<br>
 ![Regular](https://raw.githubusercontent.com/cs361-W16/Blackjack-17/master/Regular.JPG)
-
-Empty:
-![Empty](Blackjack-17/Empty.JPG)
-
-Error:
-![Error](Blackjack-17/Error.JPG)
+<br><br>
+Empty:<br>
+![Empty](https://raw.githubusercontent.com/cs361-W16/Blackjack-17/master/Empty.JPG)
+<br><br>
+Error:<br>
+![Error](https://raw.githubusercontent.com/cs361-W16/Blackjack-17/master/Error.JPG)
