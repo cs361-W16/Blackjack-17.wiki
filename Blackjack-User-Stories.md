@@ -1,5 +1,3 @@
-# Blackjack User Stories
-
 ## User Story #1 (Hit)
 ### Card: 
 "As a user, I want to hit for another card, so that I can increase my current value of my hand"
