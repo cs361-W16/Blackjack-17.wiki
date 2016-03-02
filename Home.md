@@ -4,7 +4,7 @@
 
 <u>Paper Prototypes</u>
 Regular:
-![Regular](Blackjack-17/Regular.JPG)
+![Regular](https://raw.githubusercontent.com/cs361-W16/Blackjack-17/master/Regular.JPG)
 
 Empty:
 ![Empty](Blackjack-17/Empty.JPG)
