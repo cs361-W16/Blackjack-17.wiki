@@ -1,3 +1,1 @@
-stuff.
-
-<a href="https://github.com/cs361-W16/Blackjack-17/wiki/Blackjack-User-Stories">User Stories</a>
+<a href="https://github.com/cs361-W16/Blackjack-17/wiki/Blackjack-User-Stories">Blackjack User Stories</a>
