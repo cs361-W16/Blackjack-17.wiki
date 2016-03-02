@@ -17,7 +17,7 @@ As long as the user did not bust, they will be able to select the stay button to
 To verify that the stay button functionality has successfully allowed the user to hold with their current hand, we can check that the player's turn has successfully ended with the same value held, and that the game has switched to the dealer's turn of the play.
 
 ## User Story #3 (Fold)
-[The Assignment 4 description described that this fold functionally will cause the user to lose their entire money bet, whereas when asking a TA, the player will lose only half of their bet, then receive back the other half of their bet, according to a Google search, and the player's turn will end, which is what we will be implementing for this assignment]
+The Assignment 4 description described that this fold functionally will cause the user to lose their entire money bet, whereas when asking a TA, the player will lose only half of their bet, then receive back the other half of their bet, according to a Google search, and the player's turn will end, which is what we will be implementing for this assignment
 ### Card: 
 "As a user, I want to fold on my turn, so that I can give up and stop gambling with my current hand and receive half of bet back rather than risking the chance of losing my entire bet"
 ### Conversation:
